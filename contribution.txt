@@ -1,0 +1,8 @@
+AI-Powered Predictive Maintenance System
+
+This project uses machine learning to predict
+industrial machine failures using sensor data.
+
+Contribution:
+Added project information as part of the
+Git and GitHub version control practical.
